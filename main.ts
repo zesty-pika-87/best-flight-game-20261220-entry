@@ -6,6 +6,11 @@
 // exactly the summary the judge reads. Nothing here is random — the same
 // repository always hands in the same dossier, byte for byte.
 //
+// Three sorties share one archipelago: a mail run through five glowing
+// rings, a dusk medevac on tight fuel, and a strait crossing in a 19-knot
+// crosswind — each ending in a judged landing on the island strip, with
+// fuel, hull and wind turning every leg into a decision.
+//
 // Play it locally with `node serve.ts`, then open the printed address;
 // the staged screenshots regenerate from ?shot=cover|title|flare|end.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
